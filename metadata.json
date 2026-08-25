@@ -1,0 +1,7 @@
+{
+  "name": "RMH Lab QC",
+  "description": "ISO 15189, CLIA, CAP, and 21 CFR Part 11 compliant clinical laboratory quality control analytics platform with Levey-Jennings charting, Westgard multi-rule evaluation, Six Sigma metrics, CAPA workflows, user management, and audit trails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
